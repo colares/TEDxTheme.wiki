@@ -1,1 +1,66 @@
-Welcome to the TEDxTheme wiki!
+# TEDxTheme
+
+This theme has been designed and coded by [The Working Group](http://twg.ca) and [TEDxToronto](http://www.tedxtoronto.com) in the hopes that other TEDx organizations will find this easy to use to promote and manage their own events.
+
+### Requirements
+* **PHP 5.4** or greater
+* **MySQL 5.0** or greater
+* The **mod_rewrite** Apache module
+* A recent version of **WordPress**
+
+### Installing
+
+> Assumption: This guide assumes you have a fresh install of WordPress. Without any existing contents.
+
+* A latest and working version (3.9.1) of WordPress installed. 
+* Download a copy of the theme from: , it will be saved to a file called `tedx.zip` on your computer.
+* Upload the Theme to WordPress by: `Appearance > Themes > Add New` then select the `tedx.zip` from your computer.
+* Once the theme is uploaded, activate the Theme.
+
+### Configuring The Theme
+
+* Go to `Pages > Add New` 
+
+ - Page Title: `Home`
+ - Page Template: `Homepage` (This is selected from the right hand drop down)
+ 
+ Then Save the page.
+
+* Go to `Pages > Add New`
+
+ - Page Title: `Blog`
+ 
+ Then Save the page.
+
+* Go to `Settings > Reading`
+
+ - In the `Front page displays` section, set `Front Page` to `Home` (The page we just created) and `Posts Page` to `Blog` (The page we just created)
+
+
+
+### Custom Post Type
+
+#### Speaker
+
+##### Adding a speaker
+
+1. Start with adding the `Event Year` go to `Admin > Speakers > Event Year`. 
+
+A sample event year could be:
+
+```
+Name: 2013
+Slug: 2013
+Description: The event year for 2013
+```
+
+
+
+
+## Talk
+
+## Schedule
+
+## Partner
+
+## Team
