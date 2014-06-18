@@ -50,6 +50,12 @@ Description: The talk year for 2013
 
 The short tag `[talk year='2014' location='archive|homepage' limit='6' ]` can be used to display a list of talks. 
 
+The available options are:
+
+* year: The talks to display from the talk year.
+* title: The header title to display above the talks.
+* location: homepage or archive. The style will be different depending on the location defined.
+* limit: The number of talks to show.
 
 ### Schedule
 
