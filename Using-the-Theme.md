@@ -65,9 +65,24 @@ The `[schedule]` short tag can be used to display a list of schedules.
 
 ### Partner
 
+* Start with adding the `Partner Type` go to `Admin > Partners > Partner Types`. 
+
+ A sample partner type could be:
+
+ ```
+Name: Gold
+Slug: gold
+Description: Gold Partners
+```
+
+* Go to `Partners > Add New` 
+ - Fill in the necessary details about the partner.
+ - Make sure one or more partner type is selected.
+ - Make sure a feature image is selected. 
+
 #### Displaying Partners
 
-The `[partner type='gold']` short tag can be used to display a list of schedules.
+The `[partner type='gold']` short tag can be used to display a list of partners.
 
 The available options are:
 
@@ -77,3 +92,5 @@ The available options are:
 ### Team
 
 #### Displaying Teams
+
+The `[team_members]` short tag can be used to display a list of team members.
