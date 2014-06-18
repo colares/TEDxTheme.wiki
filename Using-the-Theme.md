@@ -59,11 +59,19 @@ The available options are:
 
 ### Schedule
 
+#### Adding schedule
+
+* Go to `Schedule > Add New` 
+ - Fill in the necessary details about the schedule item.
+ - Make sure the Start and End time follows the HH:MM format.
+
 #### Displaying Schedules
 
 The `[schedule]` short tag can be used to display a list of schedules.
 
 ### Partner
+
+#### Adding partners
 
 * Start with adding the `Partner Type` go to `Admin > Partners > Partner Types`. 
 
@@ -90,6 +98,12 @@ The available options are:
 * type_name: The name to be displayed for the partner type.
 
 ### Team
+
+#### Adding teams
+
+* Go to `Team > Add New Team Member` 
+ - Fill in the necessary details about the team member.
+ - Make sure a feature image is selected. 
 
 #### Displaying Teams
 
