@@ -25,14 +25,13 @@ This theme has been designed and coded by [The Working Group](http://twg.ca) and
  - [Optional] Wufoo Shortcode Plugin (By Chris Coyier / Wufoo.)
  - [Optional] WP Canvas - Gallery (By Chris Baldelomar.)
 
-
 * Go to `Pages > Add New` 
 
  - Page Title: `Home`
  - Page Template: `Homepage` (This is selected from the right hand drop down)
- - Now
+ - Additional fields will appear on the page that will allow you to edit the homepage
+ - Fill in each of the desired fields
 
- 
  Then Save the page.
 
 * Go to `Pages > Add New`
