@@ -36,7 +36,9 @@ This theme has been designed and coded by [The Working Group](http://twg.ca) and
 
  - In the `Front page displays` section, set `Front Page` to `Home` (The page we just created) and `Posts Page` to `Blog` (The page we just created)
 
-
+* Go to `Settings > Permalinks`
+ 
+ Select `Custom Structure` and use `/blog/%postname%/` as the setting.
 
 ### Custom Post Type
 
