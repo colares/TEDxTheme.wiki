@@ -59,6 +59,21 @@ The available options are:
 
 ### Schedule
 
+#### Displaying Schedules
+
+The `[schedule]` short tag can be used to display a list of schedules.
+
 ### Partner
 
+#### Displaying Partners
+
+The `[partner type='gold']` short tag can be used to display a list of schedules.
+
+The available options are:
+
+* type: The slug of the parter type to be displayed.
+* type_name: The name to be displayed for the partner type.
+
 ### Team
+
+#### Displaying Teams
