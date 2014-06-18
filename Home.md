@@ -5,3 +5,6 @@ This theme has been designed and coded by [The Working Group](http://twg.ca) and
 ### Get Started:
 1. [Installing and Configure the Base Theme](Installing and Configure the Base Theme)
 2. [Using the Theme](Using the Theme)
+
+### Demo:
+**TODO**
