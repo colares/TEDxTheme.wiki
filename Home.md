@@ -19,10 +19,19 @@ This theme has been designed and coded by [The Working Group](http://twg.ca) and
 
 ### Configuring The Theme
 
+* Go to `Plugins > Installed Plugins > Add New` to *install and activate* the following list of plugins:
+
+ - [Required] Advanced Custom Fields (By By Elliot Condon.)
+ - [Optional] Wufoo Shortcode Plugin (By Chris Coyier / Wufoo.)
+ - [Optional] WP Canvas - Gallery (By Chris Baldelomar.)
+
+
 * Go to `Pages > Add New` 
 
  - Page Title: `Home`
  - Page Template: `Homepage` (This is selected from the right hand drop down)
+ - Now
+
  
  Then Save the page.
 
