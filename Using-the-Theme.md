@@ -27,6 +27,30 @@ The short tag `[speaker_card slug='foo,bar']` can be used to display a list of s
 
 ### Talk
 
+Talks are the performance that a speaker gave on stage.
+
+#### Adding talks
+
+* Start with adding the `Talk Year` go to `Admin > Talks > Talk Year`. 
+
+ A sample talk year could be:
+
+ ```
+Name: 2013
+Slug: 2013 (Note: this is used in the Appearances > Customize > Promoted Talk Year field)
+Description: The talk year for 2013
+```
+
+* Go to `Talks > Add New` 
+ - Fill in the necessary details about the talk.
+ - Make sure a talk year is selected.
+ - Make sure a feature image is selected. Desired size for the featured image: 240x300
+
+#### Displaying Talks
+
+The short tag `[talk year='2014' location='archive|homepage' limit='6' ]` can be used to display a list of talks. 
+
+
 ### Schedule
 
 ### Partner
