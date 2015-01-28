@@ -10,7 +10,7 @@
 > Assumption: This guide assumes you have a fresh install of WordPress. Without any existing contents.
 
 * A latest and working version (3.9.1) of WordPress installed. 
-* Download a copy of the theme from: [here](https://github.com/twg/TEDxTheme/archive/develop.zip), it will be saved to a file called `tedx.zip` on your computer.
+* Download a copy of the theme from: [here](https://github.com/twg/TEDxTheme/archive/develop.zip), it will be saved to a file called `develop.zip` on your computer.
 * Upload the theme to WordPress by: `Appearance > Themes > Add New` then select the `tedx.zip` file from your computer.
 * Once the theme is uploaded, activate the theme.
 
