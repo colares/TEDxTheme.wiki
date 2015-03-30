@@ -23,7 +23,7 @@ Description: The event year for 2013
 
 #### Displaying Speakers
 
-The short tag `[speaker_card slug='foo,bar']` can be used to display a list of speakers. This will allow you to divide speakers to multiple sections.
+The short tag `[speaker_card slug='foo,bar']` can be used to display a list of speakers where foo and bar are the individual speaker slugs, not the category slug. This will allow you to divide speakers to multiple sections.
 
 ### Talk
 
