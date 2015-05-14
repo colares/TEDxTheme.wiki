@@ -1,19 +1,22 @@
 The `TEDx` theme has been designed with ease of use by introducing many custom post types, and short tags.
 
-### Speaker
+O tema `TEDx` foi projetado para facilidade de uso, introduzindo muitos tipos de posts e personalizados.
 
-Speakers are the individual, organization or team giving the talk. 
+### Speakers (Palestrante)
 
-#### Adding speakers
+Speakers: pessoa, organização ou equipe que dá uma palestra (talk).
+
+#### Adicionando speakers
 
 * Start with adding the `Event Year` go to `Admin > Speakers > Event Year`. 
+* Comece com a adicionando o `Event Year` (Ano de Evento) visitando `Admin > Speakers > Event Year`
 
- A sample event year could be:
+ Um ano de evento pode ser:
 
  ```
-Name: 2013
-Slug: 2013 (Note: this is used in the Appearances > Customize > Promoted Speaker Year field)
-Description: The event year for 2013
+Nome: 2013
+Slug: 2013 (Nota: este é utilizado nas `Appearances > Customize > Promoted Speaker Year field`)
+Descriçã: O ano do eve event year for 2013
 ```
 
 * Go to `Speakers > Add New` 
